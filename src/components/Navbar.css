@@ -1,0 +1,26 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #2e53c4; /* dull blue */
+  color: white;
+}
+
+.logout-btn {
+  background-color: #3d5a73;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #2e4253;
+}
+
+.tambola-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
